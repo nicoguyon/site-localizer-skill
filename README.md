@@ -15,15 +15,15 @@ Give it a website URL and a target city. It will:
 
 ## Demo
 
-Built live with this skill:
+Built live with this skill on a French leather goods brand:
 
-| Site | Description | Link |
-|------|-------------|------|
-| ENVOL Tokyo | Japanese model, Tokyo backgrounds | [envol-tokyo.vercel.app](https://envol-tokyo.vercel.app) |
-| ENVOL Rio | Brazilian model, Rio backgrounds | [envol-rio.vercel.app](https://envol-rio.vercel.app) |
-| ENVOL Lune | Astronaut on the Moon (concept) | [envol-lune.vercel.app](https://envol-lune.vercel.app) |
+| Site | Description |
+|------|-------------|
+| Tokyo | Japanese model, Tokyo backgrounds |
+| Rio | Brazilian model, Rio backgrounds |
+| Moon | Astronaut on the Moon (creative concept) |
 
-Original site: [envol-paris.com](https://envol-paris.com)
+From a single original site → 3 fully localized versions in under 30 minutes total.
 
 ## Installation
 
@@ -63,12 +63,12 @@ npm i -g vercel
 In Claude Code, just say:
 
 ```
-Localize envol-paris.com to Tokyo
+Localize https://my-brand.com to Tokyo
 ```
 
 Or any variation:
 - "Clone this site for Seoul"
-- "Adapt envol-paris.com for Rio de Janeiro"
+- "Adapt my-brand.com for Rio de Janeiro"
 - "Localize this to Dubai"
 
 ## Pre-configured Cities
